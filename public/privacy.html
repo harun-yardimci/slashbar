@@ -86,7 +86,7 @@
   <div class="head">
     <div class="eyebrow">Legal</div>
     <h1>Privacy <span class="s">/</span> Policy</h1>
-    <p class="updated">Last updated: 19 July 2026</p>
+    <p class="updated">Last updated: 22 October 2026</p>
   </div>
 
   <main>
@@ -114,8 +114,11 @@
     <h2>Connected services (integrations)</h2>
     <p>If you choose to connect a third-party service — for example GitHub, Spotify, Google, Microsoft/Teams, Telegram, Linear, Jira, Notion, Slack, or GitLab — Slashbar talks to that service <strong>directly</strong> from your Mac, using credentials you provide that are stored in your Keychain. That data flows only between your device and that service and is governed by its terms and privacy policy. We do not receive or store it.</p>
 
+    <h2>Location</h2>
+    <p>Slashbar asks for your location only when you run the weather action without naming a city, and only if you allow it in the macOS prompt. It then sends coordinates rounded to about 1&nbsp;km to <a href="https://open-meteo.com/en/terms">Open-Meteo</a> to fetch the forecast. If you name a city instead, only that name is sent. We never receive or store your location.</p>
+
     <h2>Network connections</h2>
-    <p>Slashbar sends anonymous app-launch analytics to TelemetryDeck and makes one housekeeping request to GitHub for the latest released version number; installing an update downloads the release from GitHub too. Slashbar also probes <code>http://localhost:11434</code> on your own machine to see whether Ollama is running and which local models you have — that request never leaves your Mac. All other network activity is to the AI providers or services you explicitly use.</p>
+    <p>Slashbar sends anonymous app-launch analytics to TelemetryDeck. The version downloaded from this website also makes one housekeeping request to GitHub for the latest released version number, and installing an update downloads the release from GitHub too; the Mac App Store version makes no such request, because the App Store delivers its updates. Slashbar also probes <code>http://localhost:11434</code> on your own machine to see whether Ollama is running and which local models you have — that request never leaves your Mac. All other network activity is to the AI providers or services you explicitly use.</p>
 
     <h2 id="this-website">This website</h2>
     <p>slashbar.app is a static site hosted on Cloudflare. It measures traffic two ways. TelemetryDeck counts anonymous page views without cookies; its processing is described in its <a href="https://telemetrydeck.com/privacy/">privacy policy</a>. Google Analytics 4 measures visits in more detail: it sets first-party cookies in your browser (named <code>_ga</code> and <code>_ga_*</code>) to recognise returning visits, and records your approximate location derived from your IP address, your device and browser, how you arrived at the site, and the pages, scrolls and outbound links you interact with. We do not use Google Analytics for advertising or ad personalisation. Google's handling of this data is described in its <a href="https://policies.google.com/privacy">privacy policy</a> and in <a href="https://policies.google.com/technologies/partner-sites">how Google uses data from sites that use its services</a>. As the network host, Cloudflare may process basic request information (such as IP address) to deliver and protect the site, under <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare's privacy policy</a>. App downloads are served from GitHub Releases, subject to <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</p>
