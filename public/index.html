@@ -41,6 +41,7 @@
   "applicationCategory": "UtilitiesApplication",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
   "downloadUrl": "https://slashbar.app/download",
+  "sameAs": ["https://apps.apple.com/app/slashbar-command-bar/id6825537915"],
   "author": { "@type": "Person", "name": "Harun Yardımcı", "email": "hello@slashbar.app" },
   "description": "Slashbar is a command bar for macOS: copy anything, press Cmd-Shift-Space, type / and run 200+ actions — formatting, translation, window management, and the AI subscriptions you already pay for."
 }
@@ -184,6 +185,8 @@
   .close .big{font-size:clamp(52px,11vw,150px);line-height:.9;letter-spacing:-.04em;font-weight:700}
   .close .big .s{color:var(--violet);display:inline-block;transform:skewX(-9deg)}
   .close p{font-family:"JetBrains Mono",monospace;color:var(--soft);font-size:14px;margin:22px 0 30px}
+  .close .btn.ghost{margin:10px 0 0 10px}
+  .close p.note{font-size:12px;max-width:560px;margin:26px auto 0;line-height:1.6}
   .close .btn{font-size:15px;padding:14px 26px}
 
   /* ---------- footer ---------- */
@@ -250,6 +253,7 @@
       <p class="lede">Copy anything, hit <b>⌘⇧Space</b>, paste — the right action floats to the top. Format, transform, translate, move windows, drive your apps — <b>and ask the AI you already pay for.</b></p>
       <div class="cta">
         <a class="btn" href="/download">Download for macOS</a>
+        <a class="btn ghost" href="https://apps.apple.com/app/slashbar-command-bar/id6825537915">Mac App Store</a>
         <a class="btn ghost" href="#actions">See it work &nbsp;→</a>
       </div>
       <div class="meta">v0.4.1 · <b>macOS&nbsp;14+</b> · <span style="white-space:nowrap">Apple&nbsp;Silicon&nbsp;+&nbsp;Intel</span> · notarized · <b>free</b></div>
@@ -348,6 +352,8 @@
     <div class="big">press <span class="s">/</span></div>
     <p>macOS 14+ · Apple Silicon &amp; Intel · signed &amp; notarized · updates itself · 5.2 MB</p>
     <a class="btn" href="/download">Download Slashbar &nbsp;<span class="kbd">.dmg</span></a>
+    <a class="btn ghost" href="https://apps.apple.com/app/slashbar-command-bar/id6825537915">Get it on the Mac App Store</a>
+    <p class="note">The App Store version is sandboxed and updates through the App Store. It leaves out what the sandbox can't do: the Claude/Codex/Gemini CLIs, Homebrew, Git, shell commands, file search, and a few system controls.</p>
   </div>
 </section>
 
@@ -369,6 +375,7 @@
       <div class="foot-col">
         <h4>Install</h4>
         <a href="/download">Direct download</a>
+        <a href="https://apps.apple.com/app/slashbar-command-bar/id6825537915">Mac App Store</a>
         <a href="https://github.com/harun-yardimci/homebrew-slashbar">Homebrew tap</a>
         <code class="brewline">brew tap harun-yardimci/slashbar<br>brew install --cask slashbar</code>
       </div>
